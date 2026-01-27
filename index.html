@@ -34,16 +34,19 @@
         .logo-area {
             display: flex;
             justify-content: space-between;
-            align-items: baseline;
+            align-items: center;
             margin-bottom: 15px;
         }
         
-        .brand {
-            font-family: 'Helvetica Neue', Arial, sans-serif;
-            font-size: 34px;
-            font-weight: 700;
-            letter-spacing: -0.8px;
-            color: #2B1A47;
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 0;
+        }
+        
+        .logo-image {
+            height: 45px;
+            width: auto;
         }
         
         .issue-info {
@@ -389,6 +392,10 @@
             .data-number {
                 font-size: 48px;
             }
+            
+            .logo-image {
+                height: 35px;
+            }
         }
     </style>
 </head>
@@ -397,7 +404,10 @@
         <!-- Masthead -->
         <div class="masthead">
             <div class="logo-area">
-                <div class="brand">CITAGLOBAL</div>
+                <div class="logo-container">
+                    <!-- OPTION 1: If you have the logo URL -->
+                      <img src="logo.png" alt="CITA Global" class="logo-image">
+                </div>
                 <div class="issue-info">January 2026</div>
             </div>
             <div class="tagline">Empowering The Future</div>
